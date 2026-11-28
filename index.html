@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>shorts_auto</title>
+  <meta name="description" content="shorts_auto is a personal tool that uploads the operator's own videos to the operator's own YouTube channel.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>shorts_auto</h1>
+    <p class="muted">A personal YouTube upload tool / 個人用の YouTube 投稿ツール</p>
+    <nav><a href="./">Home</a><a href="privacy.html">Privacy Policy / プライバシーポリシー</a></nav>
+  </header>
+
+  <section class="card">
+    <p class="lang">English</p>
+    <h2>About</h2>
+    <p>
+      shorts_auto is a private, single-user tool operated by <strong>NBA日本人スタッツ速報</strong>.
+      It runs on the operator's own computer and uploads short videos that the operator creates
+      (YouTube Shorts about NBA basketball statistics) to the operator's own YouTube channel:
+      <a href="https://www.youtube.com/channel/UC_hFWeMbIhA5_R20qlSFbkQ">https://www.youtube.com/channel/UC_hFWeMbIhA5_R20qlSFbkQ</a>.
+    </p>
+    <h3>What it does</h3>
+    <ul>
+      <li>Uploads one video per day to the operator's own channel using the YouTube Data API v3 (<code>videos.insert</code>).</li>
+      <li>Requests only the <code>youtube.upload</code> permission.</li>
+      <li>Discloses altered or synthetic content when a video contains AI-generated footage.</li>
+    </ul>
+    <h3>What it does not do</h3>
+    <ul>
+      <li>It is not offered to, or used by, anyone other than the operator.</li>
+      <li>It does not read, collect, or store information about other YouTube users.</li>
+      <li>It does not sell or share any data with third parties.</li>
+    </ul>
+    <p>This tool uses YouTube API Services. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+  </section>
+
+  <section class="card">
+    <p class="lang">日本語</p>
+    <h2>このツールについて</h2>
+    <p>
+      shorts_auto は、<strong>NBA日本人スタッツ速報</strong> が運用する個人専用のツールです。
+      運営者自身の PC で動作し、運営者が制作したショート動画（NBA のデータ解説）を、
+      運営者自身の YouTube チャンネル（<a href="https://www.youtube.com/channel/UC_hFWeMbIhA5_R20qlSFbkQ">https://www.youtube.com/channel/UC_hFWeMbIhA5_R20qlSFbkQ</a>）に投稿します。
+    </p>
+    <h3>できること</h3>
+    <ul>
+      <li>YouTube Data API v3（<code>videos.insert</code>）で、1日1本、運営者のチャンネルに動画を投稿します。</li>
+      <li>求める権限は <code>youtube.upload</code>（動画のアップロード）のみです。</li>
+      <li>AI で生成した映像を含む動画は「改変・合成されたコンテンツ」として申告します。</li>
+    </ul>
+    <h3>しないこと</h3>
+    <ul>
+      <li>運営者以外には提供しておらず、運営者以外は利用しません。</li>
+      <li>他の YouTube ユーザーの情報を取得・収集・保存しません。</li>
+      <li>データを第三者に販売・提供しません。</li>
+    </ul>
+    <p>本ツールは YouTube API サービスを利用しています。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+  </section>
+
+  <footer class="muted">
+    Contact / お問い合わせ: <a href="mailto:goodhill34251@gmail.com">goodhill34251@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>
