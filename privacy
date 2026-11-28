@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — shorts_auto</title>
+  <meta name="description" content="Privacy Policy for shorts_auto, a personal YouTube upload tool.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Privacy Policy / プライバシーポリシー</h1>
+    <p class="muted">shorts_auto — Last updated / 最終更新日: 2026-11-28</p>
+    <nav><a href="./">Home</a><a href="privacy.html">Privacy Policy</a></nav>
+  </header>
+
+  <section class="card">
+    <p class="lang">English</p>
+
+    <p>
+      shorts_auto is a personal tool operated by <strong>NBA日本人スタッツ速報</strong> ("the operator")
+      to upload videos to the operator's own YouTube channel
+      (<a href="https://www.youtube.com/channel/UC_hFWeMbIhA5_R20qlSFbkQ">https://www.youtube.com/channel/UC_hFWeMbIhA5_R20qlSFbkQ</a>) using YouTube API Services.
+    </p>
+
+    <h2>1. Use of YouTube API Services</h2>
+    <p>
+      This tool uses YouTube API Services. By using it, you agree to be bound by the
+      <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.
+      The <a href="https://policies.google.com/privacy">Google Privacy Policy</a> also applies.
+    </p>
+
+    <h2>2. Information accessed</h2>
+    <p>
+      The tool requests only the <code>youtube.upload</code> permission, which is used solely to
+      upload videos to the operator's own channel. It does not access, collect, or store any
+      information about other YouTube users.
+    </p>
+
+    <h2>3. Storage</h2>
+    <ul>
+      <li>OAuth credentials for the operator's own Google account are stored locally on the operator's computer and are never shared with any third party.</li>
+      <li>A local log of uploaded videos (file name, title, video ID, upload time) is kept only to prevent duplicate uploads.</li>
+      <li>No data is stored on any server operated for this tool.</li>
+    </ul>
+
+    <h2>4. Sharing</h2>
+    <p>No data is sold, shared, or disclosed to third parties, and no data is used for advertising.</p>
+
+    <h2>5. Revoking access and deletion</h2>
+    <p>
+      Access can be revoked at any time from the Google security settings page:
+      <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>.
+      Locally stored credentials and logs are deleted when access is revoked or upon request.
+    </p>
+
+    <h2>6. Changes</h2>
+    <p>If this policy changes, the updated version will be posted on this page with a new "Last updated" date.</p>
+
+    <h2>7. Contact</h2>
+    <p><a href="mailto:goodhill34251@gmail.com">goodhill34251@gmail.com</a></p>
+  </section>
+
+  <section class="card">
+    <p class="lang">日本語</p>
+
+    <p>
+      shorts_auto は、<strong>NBA日本人スタッツ速報</strong>（以下「運営者」）が、YouTube API サービスを利用して
+      運営者自身の YouTube チャンネル（<a href="https://www.youtube.com/channel/UC_hFWeMbIhA5_R20qlSFbkQ">https://www.youtube.com/channel/UC_hFWeMbIhA5_R20qlSFbkQ</a>）へ動画を投稿するための個人用ツールです。
+    </p>
+
+    <h2>1. YouTube API サービスの利用</h2>
+    <p>
+      本ツールは YouTube API サービスを使用しています。本ツールの利用には
+      <a href="https://www.youtube.com/t/terms">YouTube 利用規約</a>が適用され、
+      <a href="https://policies.google.com/privacy">Google プライバシーポリシー</a>も適用されます。
+    </p>
+
+    <h2>2. 取得する情報</h2>
+    <p>
+      本ツールが求める権限は <code>youtube.upload</code> のみで、運営者自身のチャンネルへの動画投稿にのみ使用します。
+      他の YouTube ユーザーの情報は取得・収集・保存しません。
+    </p>
+
+    <h2>3. 保存</h2>
+    <ul>
+      <li>運営者自身の Google アカウントのログイン情報は、運営者の PC 内にのみ保存し、第三者には提供しません。</li>
+      <li>重複投稿を防ぐ目的に限り、投稿した動画の記録（ファイル名・タイトル・動画ID・投稿時刻）を PC 内に保存します。</li>
+      <li>本ツールのためにサーバーへデータを保存することはありません。</li>
+    </ul>
+
+    <h2>4. 第三者への提供</h2>
+    <p>データの販売・共有・開示は行わず、広告目的にも使用しません。</p>
+
+    <h2>5. アクセスの取り消しと削除</h2>
+    <p>
+      Google のセキュリティ設定（<a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>）から、
+      いつでもアクセスを取り消せます。取り消し時または依頼があった場合、PC 内のログイン情報と記録を削除します。
+    </p>
+
+    <h2>6. 変更</h2>
+    <p>本ポリシーを変更する場合は、このページに最終更新日とともに掲載します。</p>
+
+    <h2>7. お問い合わせ</h2>
+    <p><a href="mailto:goodhill34251@gmail.com">goodhill34251@gmail.com</a></p>
+  </section>
+</main>
+</body>
+</html>
